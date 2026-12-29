@@ -855,7 +855,7 @@ export default function Home() {
 
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
           <a
-            href="https://itsmerashed.vercel.app"
+            href="https://protfolio-v10.vercel.app"
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-2 mono text-[10px] uppercase tracking-[.14em] text-white/65 transition hover:text-white"
