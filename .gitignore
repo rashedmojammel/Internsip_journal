@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+.vercel
+*.log
+.DS_Store
+
+# local stray files
+/IMG_8347.JPG.jpeg
